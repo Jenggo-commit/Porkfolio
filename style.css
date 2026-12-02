@@ -146,3 +146,14 @@ hr {
 
     max-width: 700px;
 }
+
+.soon-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.soon-page h1 {
+    letter-spacing: 0.18em;
+}
