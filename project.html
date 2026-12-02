@@ -122,7 +122,7 @@
     <h1>Projects</h1>
 
     <p class="projects-intro">
-        collection ng mga meme games na gawa ko tas ai : P
+        A curated selection of software, games, and interactive experiments built across desktop, mobile, and web platforms.
     </p>
 
     <!-- SEARCH & FILTER CONTROLS -->
@@ -143,9 +143,9 @@
         </div>
     </div>
 
-    <!-- PC GAMES SECTION -->
+    <!-- ADDITIONAL DESKTOP PROJECTS -->
     <section class="game-category-section" id="pc-section">
-        <h2 class="section-title"><i class="fa-solid fa-desktop"></i> PC Games</h2>
+        <h2 class="section-title"><i class="fa-solid fa-desktop"></i> Additional Desktop Projects</h2>
 
         <!-- SEEDS OF REVIVAL -->
         <article class="project-card" data-platform="pc" data-dimension="2d">
@@ -240,8 +240,6 @@
                 <img src="gifs/FCUPunch.gif" alt="FCU Punch gameplay preview" class="project-gif">
             </div>
         </article>
-    </section>
-
     <!-- RCraft -->
         <article class="project-card" data-platform="pc" data-dimension="2d">
             <div class="project-info">
@@ -268,9 +266,9 @@
         </article>
     </section>
 
-    <!-- RECENT PROJECTS SECTION -->
+    <!-- FEATURED PROJECTS SECTION -->
     <section class="game-category-section" id="recent-projects-section">
-        <h2 class="section-title"><i class="fa-solid fa-sparkles"></i> Recent Projects</h2>
+        <h2 class="section-title"><i class="fa-solid fa-sparkles"></i> Featured Projects</h2>
 
         <article class="project-card" data-platform="pc" data-dimension="ai">
             <div class="project-info">
@@ -302,6 +300,7 @@
                 <div class="project-links">
                     <a class="download-button" href="https://github.com/Jenggo-commit/Read-Bloom" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i> App source</a>
                     <a class="download-button" href="https://readbloomfun.netlify.app/" target="_blank" rel="noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Website</a>
+                    <span class="project-status"><i class="fa-solid fa-circle-check"></i> Live website</span>
                 </div>
                 <div class="project-tech">
                     <span>Python</span>
@@ -318,9 +317,9 @@
         </article>
     </section>
 
-    <!-- MOBILE GAMES SECTION -->
+    <!-- ADDITIONAL MOBILE PROJECTS -->
     <section class="game-category-section" id="mobile-section">
-        <h2 class="section-title"><i class="fa-solid fa-mobile-screen-button"></i> Mobile Games</h2>
+        <h2 class="section-title"><i class="fa-solid fa-mobile-screen-button"></i> Additional Mobile Projects</h2>
 
         <!-- STIKMP -->
         <article class="project-card" data-platform="mobile" data-dimension="2d">
@@ -402,6 +401,12 @@
 
 <script>
         const activeFilters = new Set();
+
+        const featuredProjects = document.getElementById('recent-projects-section');
+        const projectControls = document.querySelector('.project-controls');
+        if (featuredProjects && projectControls) {
+            projectControls.parentNode.insertBefore(featuredProjects, projectControls);
+        }
 
         function toggleFilter(category, btnElement) {
             if (category === 'all') {
