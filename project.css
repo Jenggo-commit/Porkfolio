@@ -343,6 +343,31 @@ nav {
     font-weight: 500;
 }
 
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 18px 0 4px;
+}
+
+.project-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #a7a7b8;
+    font-size: 0.85rem;
+}
+
+.project-placeholder {
+    min-height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f04cff;
+    font-size: 5rem;
+    background: radial-gradient(circle at center, rgba(240, 76, 255, 0.2), transparent 60%), #0b0b13;
+}
+
 
 /* ==========================================
    PROJECT MEDIA
