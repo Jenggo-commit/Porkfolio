@@ -147,6 +147,76 @@ hr {
     max-width: 700px;
 }
 
+.selected-work {
+    max-width: 900px;
+    margin-top: 56px;
+}
+
+.section-label {
+    margin-bottom: 14px;
+    color: #111 !important;
+    font-size: 13px !important;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.work-list {
+    display: grid;
+    gap: 12px;
+}
+
+.work-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 18px 20px;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    color: #111;
+    text-decoration: none;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.work-item:hover {
+    border-color: #111;
+    transform: translateY(-2px);
+}
+
+.work-item strong,
+.work-item small {
+    display: block;
+}
+
+.work-item small {
+    margin-top: 5px;
+    color: #666;
+    font-size: 13px;
+}
+
+.work-stack {
+    color: #666;
+    font-size: 12px;
+    text-align: right;
+}
+
+@media (max-width: 700px) {
+    .content {
+        padding: 36px 24px;
+    }
+
+    .work-item {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .work-stack {
+        text-align: left;
+    }
+}
+
 .soon-page {
     display: flex;
     align-items: center;
