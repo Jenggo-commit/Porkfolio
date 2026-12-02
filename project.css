@@ -368,6 +368,10 @@ nav {
     background: radial-gradient(circle at center, rgba(240, 76, 255, 0.2), transparent 60%), #0b0b13;
 }
 
+.chat-widget {
+    display: none !important;
+}
+
 
 /* ==========================================
    PROJECT MEDIA

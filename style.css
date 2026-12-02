@@ -157,3 +157,8 @@ hr {
 .soon-page h1 {
     letter-spacing: 0.18em;
 }
+
+/* Keep unfinished support tooling out of the public portfolio. */
+.chat-widget {
+    display: none !important;
+}
